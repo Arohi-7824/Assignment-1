@@ -1,0 +1,1 @@
+This pdf contains screenshots of conversations with ChatGPT and Claude and also the screenshots where there have been evidences of both the LLM's hallucinating. At the end there is an essay one-page reflection on how generative AI may affect one's career.
